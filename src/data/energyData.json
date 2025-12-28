@@ -1,0 +1,8 @@
+[
+  {"name": "电力", "value": 2850, "percentage": 45, "trend": "up"},
+  {"name": "燃气", "value": 1520, "percentage": 24, "trend": "up"},
+  {"name": "水资源", "value": 1280, "percentage": 20, "trend": "down"},
+  {"name": "太阳能", "value": 480, "percentage": 8, "trend": "up"},
+  {"name": "风能", "value": 220, "percentage": 3, "trend": "up"}
+]
+

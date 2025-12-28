@@ -1,0 +1,8 @@
+[
+  {"name": "0-18岁", "value": 1800000, "percentage": 12},
+  {"name": "19-35岁", "value": 5200000, "percentage": 35},
+  {"name": "36-50岁", "value": 4500000, "percentage": 30},
+  {"name": "51-65岁", "value": 2250000, "percentage": 15},
+  {"name": "65岁以上", "value": 1250000, "percentage": 8}
+]
+

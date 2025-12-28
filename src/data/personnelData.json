@@ -1,0 +1,9 @@
+[
+  {"month": "1月", "newFans": 120, "newVisitors": 180},
+  {"month": "3月", "newFans": 180, "newVisitors": 220},
+  {"month": "5月", "newFans": 240, "newVisitors": 280},
+  {"month": "7月", "newFans": 320, "newVisitors": 450},
+  {"month": "9月", "newFans": 280, "newVisitors": 380},
+  {"month": "11月", "newFans": 350, "newVisitors": 420}
+]
+

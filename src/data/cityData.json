@@ -1,0 +1,19 @@
+[
+  {"name": "朝阳区", "value": 850, "people": 3200000, "traffic": 125000, "energy": 1250},
+  {"name": "海淀区", "value": 720, "people": 2800000, "traffic": 118000, "energy": 1120},
+  {"name": "丰台区", "value": 680, "people": 2100000, "traffic": 98000, "energy": 980},
+  {"name": "西城区", "value": 650, "people": 1200000, "traffic": 85000, "energy": 850},
+  {"name": "东城区", "value": 620, "people": 850000, "traffic": 72000, "energy": 720},
+  {"name": "石景山区", "value": 580, "people": 650000, "traffic": 58000, "energy": 580},
+  {"name": "通州区", "value": 750, "people": 1800000, "traffic": 105000, "energy": 1050},
+  {"name": "昌平区", "value": 720, "people": 2100000, "traffic": 98000, "energy": 980},
+  {"name": "大兴区", "value": 680, "people": 1900000, "traffic": 92000, "energy": 920},
+  {"name": "房山区", "value": 640, "people": 1100000, "traffic": 68000, "energy": 680},
+  {"name": "顺义区", "value": 660, "people": 1300000, "traffic": 75000, "energy": 750},
+  {"name": "门头沟区", "value": 520, "people": 380000, "traffic": 42000, "energy": 420},
+  {"name": "平谷区", "value": 480, "people": 450000, "traffic": 38000, "energy": 380},
+  {"name": "怀柔区", "value": 460, "people": 420000, "traffic": 35000, "energy": 350},
+  {"name": "密云区", "value": 440, "people": 480000, "traffic": 32000, "energy": 320},
+  {"name": "延庆区", "value": 400, "people": 350000, "traffic": 28000, "energy": 280}
+]
+
